@@ -528,4 +528,4 @@ protected:
     }
 
 public:
-    static JklValuePopup* create(
+    static JKLValuePopup* create();
