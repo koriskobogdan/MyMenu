@@ -1,6 +1,6 @@
 {
-  "geode": "5.9.0",
-  "gd": { "win": "2.2091", "android": "2.2091" },
+  "geode": "5.11.2",
+  "gd": { "win": "2.2081", "android": "2.2081" },
   "id": "yourname.mymenu",
   "name": "My Menu",
   "version": "v1.0.0",
