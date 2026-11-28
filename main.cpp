@@ -541,4 +541,3 @@ JklValuePopup* JklValuePopup::create(int opt, char const* name, float mn, float 
     CC_SAFE_DELETE(ret);
     return nullptr;
 }
-}
