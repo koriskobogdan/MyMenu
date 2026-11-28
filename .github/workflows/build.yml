@@ -6,31 +6,18 @@ on:
 
 jobs:
   build:
-    strategy:
-      fail-fast: false
-      matrix:
-        config:
-          - target: win
-          - target: android32
-          - target: android64
-
-    name: Build ${{ matrix.config.target }}
+    name: Build Android64
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v4
 
-      - uses: geode-sdk/build-geode-mod-docker@v1
+      - uses: geode-sdk/build-geode-mod@main
+        id: build
         with:
-          target: ${{ matrix.config.target }}
-          upload: true
+          target: Android64
 
-  merge:
-    name: Merge
-    runs-on: ubuntu-latest
-    needs: ['build']
-
-    steps:
-      - uses: geode-sdk/build-geode-mod-docker/merge@v1
+      - uses: actions/upload-artifact@v4
         with:
-          upload: true
+          name: MyMenu-android64
+          path: ${{ steps.build.outputs.build-output }}
