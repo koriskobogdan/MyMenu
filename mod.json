@@ -1,0 +1,12 @@
+{
+  "geode": "5.9.0",
+  "gd": { "win": "2.2091", "android": "2.2091" },
+  "id": "yourname.mymenu",
+  "name": "My Menu",
+  "version": "v1.0.0",
+  "developer": "yourname",
+  "description": "Simple mod menu: speed, noclip, icon colors and trail.",
+  "dependencies": {
+    "geode.node-ids": ">=v1.23.3"
+  }
+}
