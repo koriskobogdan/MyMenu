@@ -528,15 +528,17 @@ protected:
     }
 
 public:
-    static JKLValuePopup* create(int opt, char const* name, float mn, float mx, float st);
+static JklValuePopup* create(int opt, char const* name, float mn, float mx, float st);
+
 };
 
-JKLValuePopup* JKLValuePopup::create(int opt, char const* name, float mn, float mx, float st) {
-    auto ret = new JKLValuePopup();
+JklValuePopup* JklValuePopup::create(int opt, char const* name, float mn, float mx, float st) {
+    auto ret = new JklValuePopup();
     if (ret && ret->init2(opt, name, mn, mx, st)) {
         ret->autorelease();
         return ret;
     }
     CC_SAFE_DELETE(ret);
     return nullptr;
+}
 }
