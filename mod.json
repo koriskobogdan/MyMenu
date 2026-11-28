@@ -1,11 +1,11 @@
 {
   "geode": "5.11.2",
   "gd": { "win": "2.2081", "android": "2.2081" },
-  "id": "koriskobogdan.mymenu",
-  "name": "My Menu",
+  "id": "koriskobogdan.jklmod",
+  "name": "JklMOD",
   "version": "v1.0.0",
-  "developer": "yourname",
-  "description": "Simple mod menu: speed, noclip, icon colors and trail.",
+  "developer": "koriskobogdan",
+  "description": "Меню с Noclip и скоростью игры.",
   "dependencies": {
     "geode.node-ids": ">=v1.23.3"
   }
