@@ -4,8 +4,8 @@
   "id": "koriskobogdan.jklmod",
   "name": "JklMOD",
   "version": "v1.0.0",
-  "developer": "koriskobogdan",
-  "description": "Меню с Noclip и скоростью игры.",
+  "developer": "Claude",
+  "description": "Mega Hack style menu: noclip, speedhack, hitboxes, labels and more.",
   "dependencies": {
     "geode.node-ids": ">=v1.23.3"
   }
